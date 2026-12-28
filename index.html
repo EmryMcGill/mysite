@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Emry's world</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <script src="index.js"></script>
+
+    <div class="col1">
+      <div class="container nav">
+        <h2>Navigation</h2>
+        <a href="/spoons.html">Spoons</a>
+        <a href="/projects.html">Projects</a>
+        <a href="/projects.html">Trips</a>
+        <a href="/photos.html">Photo gallery</a>
+      </div>
+
+      <div class="container">
+        <h2>About me</h2>
+        <p>
+          Hello, my name is Emry. I am a human originating from British
+          Columbia. I am currently living and working in Ottawa. I love
+          climbing, mountain biking, carving spoons, and working on other
+          creative projects.
+        </p>
+      </div>
+    </div>
+
+    <div class="col2">
+      <h1 class="page-title">Emry's world</h1>
+      <div class="container">
+        <h2>Welcome to my website</h2>
+        <p>
+          A place to put my projects, hobbies, intrests and bassicly whatever.
+        </p>
+        <p>Below are some recently added photos.</p>
+        <div class="accordian">
+          <button onclick="decSlide()"><</button>
+          <div class="img-container">
+            <a class="slide" href="./photos/40.jpeg"
+              ><img src="./photos/40.jpeg" alt="photo"
+            /></a>
+            <a class="slide" href="./photos/39.jpeg"
+              ><img src="./photos/39.jpeg" alt="photo"
+            /></a>
+            <a class="slide" href="./photos/38.jpeg"
+              ><img src="./photos/38.jpeg" alt="photo"
+            /></a>
+          </div>
+          <button onclick="incSlide()">></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col3"></div>
+
+    <script>
+      let currentSlide = 0;
+      showSlides();
+
+      function incSlide() {
+        currentSlide++;
+        showSlides();
+      }
+      function decSlide() {
+        currentSlide--;
+        showSlides();
+      }
+
+      function showSlides() {
+        let slides = document.getElementsByClassName("slide");
+
+        for (i = 0; i < 3; i++) {
+          slides[i].style.display = "none";
+        }
+        slides[currentSlide].style.display = "block";
+      }
+    </script>
+  </body>
+</html>

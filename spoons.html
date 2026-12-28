@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <title>Spoons</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="spoons.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/justified-gallery@4/dist/assets/justified-gallery.css"
+    />
+  </head>
+
+  <body>
+    <a href="/" class="back-link">Emry's world</a>
+
+    <div class="tab-container">
+      <button class="tab tab-active">Gallery</button>
+      <button class="tab">Blog posts</button>
+      <h1 class="page-title">Spoons</h1>
+    </div>
+
+    <div class="container">
+      <div id="gallery">
+        <a href="./spoons/IMG_7099.JPG"
+          ><img src="./spoons/IMG_7099.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_7021.JPG"
+          ><img src="./spoons/IMG_7021.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6914.JPG"
+          ><img src="./spoons/IMG_6914.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6911.JPG"
+          ><img src="./spoons/IMG_6911.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6802.JPG"
+          ><img src="./spoons/IMG_6802.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6800.JPG"
+          ><img src="./spoons/IMG_6800.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6799.JPG"
+          ><img src="./spoons/IMG_6799.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/IMG_6506.JPG"
+          ><img src="./spoons/IMG_6506.JPG" alt="spoon"
+        /></a>
+        <a href="./spoons/DSC09162.JPG"
+          ><img src="./spoons/DSC09162.JPG" alt="spoon"
+        /></a>
+      </div>
+    </div>
+
+    <script type="module">
+      import { JustifiedGallery } from "https://cdn.jsdelivr.net/npm/justified-gallery@4/+esm";
+
+      const container = document.getElementById("gallery");
+
+      const gallery = new JustifiedGallery(container, {
+        rowHeight: 350,
+        maxRowHeight: false,
+        margins: 8,
+        border: 8,
+        lastRow: "nojustify",
+      });
+
+      gallery.init();
+    </script>
+  </body>
+</html>

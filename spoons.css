@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.container {
+  padding: 0;
+}
+
+.tab-container {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid white;
+}
+
+.tab {
+  border: 1px solid white;
+  border-bottom: none;
+  color: white;
+  background-color: rgb(38, 38, 38);
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.tab:hover {
+  border-color: greenyellow;
+  background-color: black;
+  cursor: pointer;
+}
+
+.tab-active {
+  font-weight: bold;
+  background-color: black;
+  margin-bottom: -2px;
+  border-bottom: 1px solid black;
+}
+
+.back-link {
+  margin-bottom: 1rem;
+}
+
+/* .justified-gallery > a:hover > .jg-caption,
+.justified-gallery > a:focus-visible > .jg-caption {
+  display: block;
+  opacity: 0.7;
+  pointer-events: none;
+} */

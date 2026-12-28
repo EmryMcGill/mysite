@@ -1,0 +1,13 @@
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.container {
+  padding: 0;
+}
+
+.back-link {
+  margin-bottom: 1rem;
+}

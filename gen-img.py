@@ -7,7 +7,7 @@ def natural_key(text):
   return [int(c) if c.isdigit() else c.lower() for c in re.split(r"(\d+)", text)]
 
 
-images = sorted(glob.glob("./photos/*"), key=natural_key, reverse=True)
+images = sorted(glob.glob("./spoons/*"), key=natural_key, reverse=True)
 
 for image in images:
   with Image.open(image) as img:
